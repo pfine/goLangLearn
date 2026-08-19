@@ -1,6 +1,6 @@
 package main
 
-import "fmt"
+import "fmt" // short from format, using double quotation
 
 // From https://learn.kodekloud.com/learn/courses/golang Module:1/Lesson:2
 
